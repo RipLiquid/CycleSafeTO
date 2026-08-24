@@ -1,0 +1,13 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary GIS / Office files
+*.tmp
+*.bak
+~$*
+
+# ArcGIS/QGIS caches and temporary exports
+*.lock
+*.aux.xml
