@@ -111,4 +111,4 @@ To reproduce the analysis:
 
 ## Academic Context
 
-This project originated from coursework in **GEOG 187: Geospatial Data Science** and has been reorganized here as a portfolio project. Assignment instructions, grading materials, and personal academic identifiers are intentionally excluded.
+This project originated from coursework in **GEOG 187: Geospatial Data Science** and has been reorganized here.
