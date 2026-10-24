@@ -112,3 +112,9 @@ To reproduce the analysis:
 ## Academic Context
 
 This project originated from coursework in **GEOG 187: Geospatial Data Science** and has been reorganized here.
+
+## Academic Integrity
+
+This repository contains university coursework shared for portfolio review and educational reference only. Copying, redistributing, or submitting this work as coursework is not permitted.
+
+See [ACADEMIC_INTEGRITY.md](ACADEMIC_INTEGRITY.md) for details.
