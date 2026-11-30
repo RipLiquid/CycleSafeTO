@@ -20,13 +20,13 @@ This is an **exploratory spatial analysis**. The maps identify geographic patter
 
 ![Cyclist collision density in Toronto](images/cyclist-collision-density.png)
 
-A heat-map visualization was used to identify concentrations of cyclist KSI collisions. Higher-density areas are concentrated in central Toronto, with visible clustering along major downtown corridors.
+*The heat map shows where cyclist collisions involving killed or seriously injured road users cluster, especially in central Toronto.*
 
 ### Collision Density + Cycling Network
 
 ![Cyclist collision density with cycling infrastructure](images/cycling-network-overlay.png)
 
-The cycling network was overlaid on the collision-density surface to compare collision concentrations with the spatial distribution of cycling facilities.
+*The same density layer with cycling facilities overlaid by type.*
 
 ## Workflow
 
