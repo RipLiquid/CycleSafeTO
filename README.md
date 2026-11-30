@@ -94,16 +94,7 @@ CycleSafeTO/
 
 ## Reproducing the Analysis
 
-Because the original work was created in ArcGIS Online and the submitted course archive did not include an exportable ArcGIS project package or the raw source datasets, this repository preserves the analysis outputs and documents the workflow rather than packaging a local project file.
-
-To reproduce the analysis:
-
-1. Download the current versions of the collision and cycling-network datasets from the sources in `data/README.md`.
-2. Import the datasets into ArcGIS Online.
-3. Filter the collision layer to relevant cyclist records with valid coordinates.
-4. Create a density/heat-map visualization for collision locations.
-5. Style the cycling-network layer by infrastructure type.
-6. Overlay the layers and adjust transparency for comparison.
+Download the collision and cycling-network layers from the [data guide](data/README.md). Import them into ArcGIS Online, filter to cyclist records with valid coordinates, and overlay the heat map and facility lines. See the [methodology](docs/methodology.md) for filtering, symbology, and transparency settings.
 
 ## Skills Demonstrated
 
