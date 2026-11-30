@@ -1,18 +1,8 @@
 # CycleSafeTO
 
-**Exploratory spatial analysis of cyclist collisions and cycling infrastructure in Toronto using ArcGIS Online and open municipal data.**
+Where do Toronto collisions involving cyclists and killed or seriously injured road users cluster, and how do those clusters overlap with the cycling network? CycleSafeTO compares collision density with lanes, tracks, and trails in ArcGIS Online. The comparison shows spatial overlap and leaves causation open.
 
 ![Cyclist collisions and cycling network in Toronto](images/cycling-network-overlay.png)
-
-## Overview
-
-CycleSafeTO examines where cyclist collisions involving killed or seriously injured (KSI) road users are concentrated in Toronto and how those patterns overlap with the city's cycling network.
-
-The project combines cyclist collision point data with cycling infrastructure line data in ArcGIS Online. Collision locations were visualized as a density heat map and compared with bike lanes, cycle tracks, multi-use trails, and other cycling facilities.
-
-> **Research question:** Where are the most frequent bicycle collisions in Toronto, and how do those collision concentrations relate spatially to designated cycling infrastructure?
-
-This is an **exploratory spatial analysis**. The maps identify geographic patterns and areas for further investigation; they do not establish that cycling infrastructure causes or prevents collisions.
 
 ## Project Outputs
 
